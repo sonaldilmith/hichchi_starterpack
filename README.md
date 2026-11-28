@@ -1,1 +1,0 @@
-# hichchi_starterpack
