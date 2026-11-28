@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'hichchi_starterpack'
-author 'Hichchi Development'
+author 'Sonal Dilmith'
 description ''
 version '1.1.1'
 
