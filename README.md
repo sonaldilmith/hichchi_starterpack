@@ -1,9 +1,5 @@
 # hichchi_starterpack v1.1.1
 
-NPC-only one-time starter pack for QBox.
-
-Players must visit the configured NPC and use ox_target to claim. The old `/starterpack` command and NUI have been removed. The server also verifies that the player is physically near the NPC before granting rewards.
-
 ## Requirements
 
 - qbx_core
